@@ -1,5 +1,7 @@
 # agent-notification
 
+简体中文 | [English](README_EN.md)
+
 给 `Claude Code` / `Codex` / `Gemini CLI` 增加 macOS 通知。
 
 ![alt text](image.png)
